@@ -5,6 +5,12 @@ TaskFlow là một ứng dụng quản lý công việc hiện đại, đẹp m�
 
 ---
 
+##  Triển khai môi trường online
+
+- Link deployed: https://coding-test-srtgroup-nguyen-tam-tha.vercel.app
+
+---
+
 ##  Tính năng Nổi bật
 
 1. **Quản lý công việc cốt lõi**:
