@@ -1,7 +1,7 @@
 # TaskFlow - Ứng dụng Quản lý Công việc (Todo List)
 # Ứng viên: Nguyễn Tâm Thành
 
-TaskFlow là một ứng dụng quản lý công việc hiện đại, đẹp mắt và tối ưu hóa hiệu năng, được xây dựng trên nền tảng **React (TypeScript)**, **Vite**, và **Vanilla CSS**. Ứng dụng tích hợp đầy đủ các nghiệp vụ quản lý công việc nâng cao, hỗ trợ Light/Dark mode, Responsive, xử lý dữ liệu và Unit Tests chi tiết.
+TaskFlow là một ứng dụng quản lý công việc hiện đại, đẹp mắt và tối ưu hóa hiệu năng, được xây dựng trên nền tảng **React (TypeScript)**, **Vite**, và **Vanilla CSS**. Ứng dụng tích hợp đầy đủ các nghiệp vụ quản lý công việc nâng cao, hỗ trợ Light/Dark mode, Responsive, xử lý dữ liệu và Unit Tests chi tiết
 
 ---
 
